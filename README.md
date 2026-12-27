@@ -10,7 +10,7 @@ MiaoMiaoWuX（MMWX）主控自定义 CSS，保留 Wyatt 当前使用的奶油底
 | --- | --- | --- |
 | Wyatt | [controller.css](themes/wyatt/controller.css) | [安装与使用](themes/wyatt/README.md) |
 
-当前样式版本：`v2026.12.13-02`，基于第一个「妙妙屋」主题底层适配并保留 Wyatt 当前外观。更新记录见 [CHANGELOG.md](CHANGELOG.md)。目前仅提供主控 CSS，不提供 TG Bot Mini App CSS。
+当前样式版本：`v2026.12.13-03`，基于第一个「妙妙屋」主题底层适配并保留 Wyatt 当前外观。更新记录见 [CHANGELOG.md](CHANGELOG.md)。目前仅提供主控 CSS，不提供 TG Bot Mini App CSS。
 
 ## 安装
 
@@ -46,7 +46,7 @@ CSS 直链：[controller.css（Raw）](https://raw.githubusercontent.com/Wyatt32
 ## 使用限制
 
 - 需要 MMWX 自定义 CSS 功能可用，并使用支持 CSS 嵌套、`:has()` 和 `color-mix()` 的现代浏览器。
-- 主控自定义 CSS 上限为 **65,536 个 UTF-8 字节**，不是字符数。当前内容去掉末尾换行为 **64,793 字节**，文件含末尾换行为 **64,794 字节**；保存前请查看编辑框字节计数。
+- 主控自定义 CSS 上限为 **65,536 个 UTF-8 字节**，不是字符数。当前内容去掉末尾换行为 **64,703 字节**，文件含末尾换行为 **64,704 字节**；保存前请查看编辑框字节计数。
 - 样式通过 Google Fonts 加载字体，加载失败时回退到系统字体。
 - 仓库中的 CSS 与 2026-12-13 网站生效版本一致，仅保留文件末尾换行。版本信息放在说明与更新记录中，不额外加入 CSS 文件头。
 - 发布内容仅含样式和说明，不上传真实节点截图、后台数据或历史调试文件。
